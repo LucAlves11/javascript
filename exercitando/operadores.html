@@ -30,34 +30,36 @@
 
         //Ex 8:
         let pontos = 10;
-        console.log(pontos += 5);
-        console.log(pontos *= 2);
-        console.log(pontos -= 4);
-        console.log(pontos /= 2);
+        pontos += 5;
+        pontos *= 2;
+        pontos -= 4;
+        pontos /= 2;
         console.log(`Seus pontos finais são: ${pontos}`);
         
         //Ex 9:
         let dinheiro = 500;
-        console.log(dinheiro -= 120);
-        console.log(dinheiro += 300);
-        console.log(dinheiro /= 2);
+        dinheiro -= 120;
+        dinheiro += 300;
+        dinheiro /= 2;
+        console.log(`Dinheiro final: ${dinheiro}`);
 
         //Ex 10: 
         let estoque = 100;
-        console.log(estoque -= 8);
-        console.log(estoque += 25);
-        console.log(estoque -= 10);
+        estoque -= 8;
+        estoque += 25;
+        estoque -= 10;
+        console.log(`Estoque final: ${estoque}`);
 
         //Ex 11: resultado sem codar = 8
 
-        //Ex 12:
+        //Ex 12: ou contador += 5;
         let contador = 0;
         while (contador <= 5) {
             console.log(contador);
             contador++;
         }
 
-        //Ex 13:
+        //Ex 13: 
         let vidas = 10;
         while (vidas >= 7) {
             console.log(vidas);
@@ -66,12 +68,13 @@
 
         //Ex 14:
         let idade = 20;
-        console.log(`Sua idade daqui 5 anos será: ${idade + 5} anos`);
+        idade += 5;
+        console.log(`Sua idade daqui 5 anos será: ${idade} anos`);
 
         //Ex 15:
         let salario = 2500;
-        salario = salario += 350;
-        salario = salario -= 120;
+        salario += 350;
+        salario -= 120;
         console.log(`Seu salário pós mudanças é: ${salario.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})}`)
 
         //Ex 16:
@@ -87,12 +90,12 @@
 
         //Ex FINAL: 
         let estoque1 = 150;
-        estoque1 = estoque1 += 40;
-        estoque1 = estoque1 -= 35;
-        estoque1 = estoque1 += 12;
-        estoque1 = estoque1 /= 2;
-        estoque1 = estoque1 += 50;
-        estoque1 = estoque1 -= 18;
+        estoque1 += 40;
+        estoque1 -= 35;
+        estoque1 += 12;
+        estoque1 /= 2;
+        estoque1 += 50;
+        estoque1 -= 18;
         console.log(`Estoque final: ${estoque1}`);
     </script>
 </body>
