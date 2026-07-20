@@ -198,7 +198,8 @@ Entrada negada.*/
         //Ex 8 resultado antes de codar = true devido ao autorizado ser true
         let idade2 = 17;
         let autorizado = true;
-        console.log(idade >= 18 && autorizado);
+        console.log(idade2 >= 18 && autorizado);
+        // && precisa de dois lados 'true' -> esse é false, errei
 
         //Ex 9
         let nota = 8;
@@ -211,7 +212,7 @@ Entrada negada.*/
         let usuarioDigitado = "admin";
         let senhaDigitada = "654321";
 
-        let loginValido = usuario == usuarioDigitado && senha1 == senhaDigitada ;
+        let loginValido = usuario === usuarioDigitado && senha1 === senhaDigitada ;
         console.log(loginValido);
 
         //Ex 11
