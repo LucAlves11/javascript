@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /* 
+Exercício 1 — Maior que (>)
+
+Crie uma variável:
+
+let idade = 20;
+
+Mostre no console o resultado da comparação:
+
+idade > 18
+
+Sem usar if.
+
+Exercício 2 — Igualdade (==)
+
+Crie:
+
+let numero = "15";
+
+Compare esse valor com:
+
+15
+
+Utilizando ==.
+
+O que apareceu no console?
+
+Exercício 3 — Identidade (===)
+
+Utilizando as mesmas variáveis do exercício anterior, faça agora a comparação usando:
+
+===
+
+Veja se o resultado muda.
+
+Exercício 4 — Diferente (!=)
+
+Crie:
+
+let senha = 1234;
+
+Compare com:
+
+4321
+
+Mostre o resultado da comparação.
+
+Exercício 5 — Operador lógico E (&&)
+
+Crie:
+
+let idade = 22;
+let possuiCNH = true;
+
+Crie uma variável chamada podeDirigir que receba o resultado da condição:
+
+ter 18 anos ou mais
+e
+possuir CNH
+
+Depois mostre podeDirigir.
+
+Exercício 6 — Operador lógico OU (||)
+
+Crie:
+
+let temIngresso = false;
+let nomeNaLista = true;
+
+Crie uma variável chamada podeEntrar.
+
+A pessoa poderá entrar se:
+
+tiver ingresso
+ou
+estiver na lista.
+
+Exercício 7 — Operador lógico NÃO (!)
+
+Crie:
+
+let lampadaLigada = true;
+
+Mostre no console o valor contrário usando apenas o operador !.
+
+Exercício 8 — Misturando operadores
+
+Crie:
+
+let idade = 17;
+let autorizado = true;
+
+Mostre o resultado desta condição:
+
+idade >= 18 && autorizado
+
+Antes de executar, tente adivinhar o resultado.
+
+Exercício 9 — Operador ternário
+
+Crie:
+
+let nota = 8;
+
+Utilize o operador ternário para mostrar:
+
+Aprovado
+
+ou
+
+Reprovado
+Exercício 10 — Desafio
+
+Você está criando um sistema de login.
+
+Crie:
+
+let usuario = "admin";
+let senha = "123456";
+
+Agora compare com:
+
+let usuarioDigitado = "admin";
+let senhaDigitada = "654321";
+
+Crie uma variável chamada loginValido.
+
+Ela deve ser true apenas se:
+
+o usuário estiver correto;
+e a senha estiver correta.
+
+Depois mostre o resultado no console.
+
+⭐ Desafio Final (vale a pena pensar)
+
+Crie as variáveis:
+
+let idade = 16;
+let acompanhado = true;
+
+Uma pessoa poderá entrar no cinema se:
+
+tiver 18 anos ou mais;
+
+OU
+
+estiver acompanhada por um responsável.
+
+Sem usar if, resolva usando apenas operadores lógicos e, no final, utilize um operador ternário para imprimir:
+
+Entrada permitida.
+
+ou
+
+Entrada negada.*/
+
+        //Ex 1
+        let idade = 20
+        console.log(idade > 18);
+
+        //Ex 2
+        let numero = "15";
+        console.log(numero == 15);
+
+        //Ex 3
+        console.log(numero === 15);
+
+        //Ex 4
+        let senha = 1234;
+        console.log(senha != 4321);
+
+        //Ex 5
+        let idade1 = 22;
+        let possuiCNH = true;
+        let podeDirigir = idade1 >= 18 && possuiCNH;
+        console.log(podeDirigir);
+        
+        //Ex 6
+        let temIngresso = false;
+        let nomeNaLista = true;
+        let podeEntrar = temIngresso || nomeNaLista;
+        console.log(podeEntrar);
+
+        //Ex 7
+        let lampadaLigada = true;
+        console.log(!lampadaLigada);
+
+        //Ex 8 resultado antes de codar = true devido ao autorizado ser true
+        let idade2 = 17;
+        let autorizado = true;
+        console.log(idade >= 18 && autorizado);
+
+        //Ex 9
+        let nota = 8;
+        console.log(nota >= 7 ? "Aprovado" : "Reprovado");
+        
+        //Ex 10
+        let usuario = "admin";
+        let senha1 = "123456";
+
+        let usuarioDigitado = "admin";
+        let senhaDigitada = "654321";
+
+        let loginValido = usuario == usuarioDigitado && senha1 == senhaDigitada ;
+        console.log(loginValido);
+
+        //Ex 11
+        let idade3 = 16;
+        let acompanhado = true;
+        let entrarCinema = idade3 >= 18 || acompanhado;
+        console.log(entrarCinema ? "Entrada permitida" : "Entrada negada");
+        
+    </script>
+</body>
+</html>
